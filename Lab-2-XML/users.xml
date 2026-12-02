@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lab Program 2: User details stored in XML -->
+<users>
+    <user>
+        <id>1</id>
+        <name>Alice Smith</name>
+        <email>alice.s@example.com</email>
+        <city>New York</city>
+    </user>
+    <user>
+        <id>2</id>
+        <name>Bob Johnson</name>
+        <email>bob.j@example.com</email>
+        <city>Los Angeles</city>
+    </user>
+    <user>
+        <id>3</id>
+        <name>Charlie Brown</name>
+        <email>charlie.b@example.com</email>
+        <city>Chicago</city>
+    </user>
+    <user>
+        <id>4</id>
+        <name>Diana Prince</name>
+        <email>diana.p@example.com</email>
+        <city>Washington D.C.</city>
+    </user>
+    <user>
+        <id>5</id>
+        <name>Eve Adams</name>
+        <email>eve.a@example.com</email>
+        <city>Miami</city>
+    </user>
+    <user>
+        <id>6</id>
+        <name>Frank White</name>
+        <email>frank.w@example.com</email>
+        <city>Houston</city>
+    </user>
+    <user>
+        <id>7</id>
+        <name>Grace Taylor</name>
+        <email>grace.t@example.com</email>
+        <city>Seattle</city>
+    </user>
+    <user>
+        <id>8</id>
+        <name>Henry Miller</name>
+        <email>henry.m@example.com</email>
+        <city>Boston</city>
+    </user>
+    <user>
+        <id>9</id>
+        <name>Ivy Davis</name>
+        <email>ivy.d@example.com</email>
+        <city>San Francisco</city>
+    </user>
+    <user>
+        <id>10</id>
+        <name>Jack Wilson</name>
+        <email>jack.w@example.com</email>
+        <city>Denver</city>
+    </user>
+</users>
+
